@@ -1,0 +1,12 @@
+{
+  "name": "paperwork-render",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Playwright render step for the paperwork Ruby CLI (HTML -> PDF + screenshot).",
+  "scripts": {
+    "postinstall": "playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
